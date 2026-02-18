@@ -1,0 +1,32 @@
+{
+  "clawsales": {
+    "simulation": {
+      "total_days": 14,
+      "iterations_per_day": 12
+    },
+    "economic": {
+      "initial_balance": 10,
+      "token_pricing": {
+        "input_per_1m": 2.5,
+        "output_per_1m": 10.0
+      },
+      "commission_rate": 0.2,
+      "deal_size_range": [
+        50,
+        500
+      ],
+      "response_rate_range": [
+        0.05,
+        0.25
+      ]
+    },
+    "task_types": [
+      "cold_outreach",
+      "objection_handling",
+      "proposal",
+      "followup",
+      "closing",
+      "pipeline_management"
+    ]
+  }
+}
